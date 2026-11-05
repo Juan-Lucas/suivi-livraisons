@@ -1,7 +1,7 @@
 """Mise en forme du rapport affiché dans le terminal."""
 
 from .chargement import Livraison
-from .retards import retard_moyen, taux_retard_par_route
+from .retards import alertes_transporteurs, retard_moyen, taux_retard_par_route
 
 
 def rapport_texte(livraisons: list[Livraison]) -> str:
@@ -17,4 +17,10 @@ def rapport_texte(livraisons: list[Livraison]) -> str:
     taux = taux_retard_par_route(livraisons)
     for route, t in sorted(taux.items(), key=lambda x: -x[1]):
         lignes.append(f"  {route:<28} {t:>5.0%}")
+    alertes = alertes_transporteurs(livraisons)
+    lignes += ["", "Alertes transporteurs (taux de retard > 30 %) :"]
+    if not alertes:
+        lignes.append("  aucune")
+    for transporteur, t in sorted(alertes.items(), key=lambda x: -x[1]):
+        lignes.append(f"  ! {transporteur:<26} {t:>5.0%}")
     return "\n".join(lignes)

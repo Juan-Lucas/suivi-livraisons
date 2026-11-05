@@ -4,7 +4,7 @@ import unittest
 from datetime import date
 
 from livraisons.chargement import Livraison
-from livraisons.retards import retard_jours, taux_retard_par_route
+from livraisons.retards import alertes_transporteurs, retard_jours, taux_retard_par_route
 
 
 def liv(prevue, reelle, transporteur="T1", origine="A", destination="B"):
@@ -27,6 +27,11 @@ class TestRetards(unittest.TestCase):
         data = [liv("2026-10-01", "2026-10-02"), liv("2026-10-01", "2026-10-01"),
                 liv("2026-10-01", None)]
         self.assertEqual(taux_retard_par_route(data), {"A -> B": 0.5})
+
+    def test_alerte_transporteur(self):
+        data = [liv("2026-10-01", "2026-10-05", transporteur="Lent"),
+                liv("2026-10-01", "2026-10-01", transporteur="Rapide")]
+        self.assertEqual(alertes_transporteurs(data), {"Lent": 1.0})
 
 
 if __name__ == "__main__":
