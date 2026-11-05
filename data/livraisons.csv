@@ -1,0 +1,61 @@
+id,transporteur,origine,destination,distance_km,poids_kg,date_prevue,date_reelle
+LIV-001,Mwangaza Logistique,Lubumbashi,Kolwezi,300,1500,2026-10-03,2026-10-03
+LIV-002,Bon Voyage Cargo,Likasi,Kolwezi,180,12000,2026-10-21,2026-10-20
+LIV-003,Trans-Copperbelt,Kasumbalesa,Lubumbashi,95,3200,2026-09-01,
+LIV-004,Katanga Express,Kolwezi,Lubumbashi,300,3200,2026-09-29,2026-10-03
+LIV-005,Bon Voyage Cargo,Lubumbashi,Likasi,120,5000,2026-09-17,2026-09-20
+LIV-006,Katanga Express,Lubumbashi,Kipushi,30,3200,2026-10-17,2026-10-17
+LIV-007,Trans-Copperbelt,Kasumbalesa,Lubumbashi,95,800,2026-10-12,
+LIV-008,Mwangaza Logistique,Kolwezi,Lubumbashi,300,5000,2026-09-24,2026-09-24
+LIV-009,Bon Voyage Cargo,Likasi,Kolwezi,180,5000,2026-10-26,2026-10-30
+LIV-010,Mwangaza Logistique,Likasi,Kolwezi,180,12000,2026-10-25,2026-10-24
+LIV-011,Katanga Express,Likasi,Kolwezi,180,800,2026-10-07,2026-10-07
+LIV-012,Katanga Express,Lubumbashi,Kipushi,30,12000,2026-10-16,
+LIV-013,Bon Voyage Cargo,Kasumbalesa,Lubumbashi,95,800,2026-09-10,2026-09-12
+LIV-014,Bon Voyage Cargo,Lubumbashi,Kipushi,30,12000,2026-10-14,2026-10-17
+LIV-015,Mwangaza Logistique,Kasumbalesa,Lubumbashi,95,5000,2026-10-06,2026-10-05
+LIV-016,Trans-Copperbelt,Kasumbalesa,Lubumbashi,95,800,2026-09-19,2026-09-21
+LIV-017,Bon Voyage Cargo,Lubumbashi,Likasi,120,3200,2026-10-22,2026-10-21
+LIV-018,Mwangaza Logistique,Lubumbashi,Likasi,120,5000,2026-10-15,2026-10-14
+LIV-019,Katanga Express,Likasi,Kolwezi,180,800,2026-10-24,2026-10-23
+LIV-020,Mwangaza Logistique,Kasumbalesa,Lubumbashi,95,5000,2026-09-29,2026-09-29
+LIV-021,Bon Voyage Cargo,Kolwezi,Lubumbashi,300,3200,2026-09-05,2026-09-04
+LIV-022,Trans-Copperbelt,Lubumbashi,Kolwezi,300,5000,2026-10-18,2026-10-20
+LIV-023,Katanga Express,Lubumbashi,Kolwezi,300,12000,2026-09-01,2026-09-01
+LIV-024,Trans-Copperbelt,Kolwezi,Lubumbashi,300,12000,2026-09-16,2026-09-17
+LIV-025,Mwangaza Logistique,Lubumbashi,Kasumbalesa,95,1500,2026-09-10,2026-09-14
+LIV-026,Trans-Copperbelt,Likasi,Kolwezi,180,800,2026-10-01,2026-10-01
+LIV-027,Trans-Copperbelt,Kasumbalesa,Lubumbashi,95,12000,2026-09-09,
+LIV-028,Bon Voyage Cargo,Lubumbashi,Kasumbalesa,95,5000,2026-09-25,2026-09-25
+LIV-029,Katanga Express,Lubumbashi,Kolwezi,300,3200,2026-09-25,2026-09-25
+LIV-030,Mwangaza Logistique,Lubumbashi,Kipushi,30,12000,2026-10-20,2026-10-20
+LIV-031,Mwangaza Logistique,Kasumbalesa,Lubumbashi,95,800,2026-10-14,2026-10-14
+LIV-032,Bon Voyage Cargo,Kasumbalesa,Lubumbashi,95,1500,2026-10-07,2026-10-07
+LIV-033,Trans-Copperbelt,Likasi,Kolwezi,180,12000,2026-09-28,2026-09-27
+LIV-034,Katanga Express,Lubumbashi,Likasi,120,1500,2026-10-06,2026-10-06
+LIV-035,Katanga Express,Lubumbashi,Kolwezi,300,5000,2026-09-29,2026-09-29
+LIV-036,Katanga Express,Lubumbashi,Kipushi,30,12000,2026-09-09,2026-09-09
+LIV-037,Trans-Copperbelt,Lubumbashi,Likasi,120,3200,2026-10-13,2026-10-12
+LIV-038,Bon Voyage Cargo,Kasumbalesa,Lubumbashi,95,1500,2026-10-26,2026-10-29
+LIV-039,Trans-Copperbelt,Lubumbashi,Kasumbalesa,95,3200,2026-09-17,2026-09-16
+LIV-040,Trans-Copperbelt,Kasumbalesa,Lubumbashi,95,800,2026-09-21,2026-09-20
+LIV-041,Mwangaza Logistique,Likasi,Kolwezi,180,800,2026-10-23,
+LIV-042,Trans-Copperbelt,Kolwezi,Lubumbashi,300,5000,2026-09-15,2026-09-16
+LIV-043,Mwangaza Logistique,Lubumbashi,Kipushi,30,800,2026-09-27,2026-09-27
+LIV-044,Trans-Copperbelt,Lubumbashi,Kasumbalesa,95,800,2026-09-23,2026-09-23
+LIV-045,Mwangaza Logistique,Likasi,Kolwezi,180,12000,2026-10-06,2026-10-06
+LIV-046,Mwangaza Logistique,Lubumbashi,Kasumbalesa,95,3200,2026-10-13,2026-10-13
+LIV-047,Bon Voyage Cargo,Lubumbashi,Kolwezi,300,3200,2026-09-11,2026-09-12
+LIV-048,Trans-Copperbelt,Lubumbashi,Kipushi,30,3200,2026-10-12,2026-10-12
+LIV-049,Katanga Express,Likasi,Kolwezi,180,3200,2026-09-19,2026-09-19
+LIV-050,Katanga Express,Lubumbashi,Kasumbalesa,95,5000,2026-09-01,2026-09-01
+LIV-051,Katanga Express,Lubumbashi,Kolwezi,300,800,2026-09-07,2026-09-07
+LIV-052,Mwangaza Logistique,Lubumbashi,Kolwezi,300,5000,2026-09-21,2026-09-21
+LIV-053,Trans-Copperbelt,Lubumbashi,Kasumbalesa,95,3200,2026-10-09,2026-10-09
+LIV-054,Mwangaza Logistique,Kolwezi,Lubumbashi,300,800,2026-09-25,2026-09-25
+LIV-055,Bon Voyage Cargo,Lubumbashi,Kipushi,30,3200,2026-09-02,
+LIV-056,Mwangaza Logistique,Lubumbashi,Kipushi,30,3200,2026-09-19,2026-09-19
+LIV-057,Bon Voyage Cargo,Kolwezi,Lubumbashi,300,12000,2026-09-21,2026-09-21
+LIV-058,Trans-Copperbelt,Lubumbashi,Kasumbalesa,95,800,2026-10-06,
+LIV-059,Katanga Express,Lubumbashi,Kipushi,30,800,2026-09-11,2026-09-11
+LIV-060,Mwangaza Logistique,Lubumbashi,Likasi,120,800,2026-10-09,2026-10-09
