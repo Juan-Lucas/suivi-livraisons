@@ -57,7 +57,9 @@ le module livraisons/retards.py à quelqu'un qui découvre le projet.
 
 - Un schéma du chemin d'une livraison : CSV -> Livraison -> retard_jours
   -> est_en_retard -> taux par route.
-- Un exemple chiffré avec 3 livraisons (une en retard, une à l'heure, une en cours).
+- Un exemple chiffré avec 3 vraies livraisons de data/livraisons.csv, sur la
+  route Kasumbalesa -> Lubumbashi (une en retard, une à l'heure, une en cours),
+  puis le taux de cette route : il doit être le même que dans python main.py.
 - Le moins de texte possible : des visuels d'abord.
 - Seulement ce module, pas tout le projet.
 ```
