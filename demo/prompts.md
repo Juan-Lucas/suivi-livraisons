@@ -30,6 +30,8 @@ Message à faire passer : *le mémo m'oblige à comprendre avant que le code exi
 
 ## Démo 2 — La relecture par un second agent (nouvelle session)
 
+La branche `feature/alerte-transporteurs` est préparée à l'avance, avec un défaut volontaire. Dis-le à la salle après la révélation (voir le guide de démo).
+
 Ouvre une **nouvelle** session de l'agent (sans l'historique de la démo 1), puis :
 
 ```
@@ -45,7 +47,20 @@ Ne te contente pas de valider. Explique-moi :
 
 Résultat attendu : l'agent remarque que `alertes_transporteurs` compte les livraisons **en cours** dans le total, alors que `taux_retard_par_route` les exclut. Trans-Copperbelt tombe à 25 % au lieu de 33 % et l'alerte disparaît. Les tests passent quand même.
 
-Message à faire passer : *les tests sont verts, le code est propre, et pourtant c'est faux. Il faut comprendre, pas seulement valider.*
+Puis corrige toi-même, **sans l'agent**. Dans `livraisons/retards.py`, fonction `alertes_transporteurs`, remplace les trois lignes de la boucle par :
+
+```python
+        statut = est_en_retard(liv)
+        if statut is None:
+            continue
+        total[liv.transporteur] += 1
+        retards[liv.transporteur] += int(statut)
+```
+
+Relance `python main.py` : Trans-Copperbelt revient à 33 % et Bon Voyage Cargo remonte à 50 %.
+Faute de frappe ? `git restore .` puis `git apply demo/secours/correctif_alerte.patch`.
+
+Message à faire passer : *les tests sont verts, le code est propre, et pourtant c'est faux. L'agent trouve le défaut ; je le corrige, parce que je sais pourquoi la correction marche.*
 
 ---
 

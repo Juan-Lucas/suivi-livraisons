@@ -34,6 +34,8 @@ Le test ajouté n'a aucune livraison en cours.
 
 ## Correctif
 
+Prêt à appliquer sur la branche : `git apply demo/secours/correctif_alerte.patch`. Le rapport affiche alors Bon Voyage Cargo à 50 % et Trans-Copperbelt à 33 %.
+
 ```python
 for liv in livraisons:
     statut = est_en_retard(liv)
