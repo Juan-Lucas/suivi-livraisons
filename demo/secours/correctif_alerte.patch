@@ -1,0 +1,18 @@
+diff --git a/livraisons/retards.py b/livraisons/retards.py
+index aac78be..5524ce2 100644
+--- a/livraisons/retards.py
++++ b/livraisons/retards.py
+@@ -49,9 +49,11 @@ def alertes_transporteurs(livraisons: list[Livraison],
+     total = defaultdict(int)
+     retards = defaultdict(int)
+     for liv in livraisons:
++        statut = est_en_retard(liv)
++        if statut is None:
++            continue
+         total[liv.transporteur] += 1
+-        if est_en_retard(liv):
+-            retards[liv.transporteur] += 1
++        retards[liv.transporteur] += int(statut)
+     taux = {t: retards[t] / total[t] for t in total}
+     return {t: v for t, v in taux.items() if v > seuil}
+ 

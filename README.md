@@ -35,4 +35,6 @@ demo/secours/              résultats préparés si l'agent ou internet lâche
 
 Voir le défaut : `git checkout feature/alerte-transporteurs` puis `python main.py`. Trans-Copperbelt n'apparaît pas dans les alertes alors qu'il devrait (33 %). Explication dans `demo/secours/revue_attendue.md`.
 
+Corriger le défaut (sur la branche) : `git apply demo/secours/correctif_alerte.patch`, puis `python main.py`. Annuler : `git restore .`.
+
 Revenir au départ : `git checkout main`.
